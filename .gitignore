@@ -1,0 +1,6 @@
+# build artifacts
+test_matrix
+test_activate
+test_network
+*.o
+*.dSYM/
