@@ -1,7 +1,8 @@
 #include "matrix.h"
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     /* Test basic multiply:
      *
      *  A = [1 2]    B = [5 6]    C = A*B = [1*5+2*7  1*6+2*8] = [19 22]
@@ -11,11 +12,15 @@ int main(void) {
     Matrix b = mat_alloc(2, 2);
     Matrix c = mat_alloc(2, 2);
 
-    a.data[0]=1; a.data[1]=2;
-    a.data[2]=3; a.data[3]=4;
+    a.data[0] = 1;
+    a.data[1] = 2;
+    a.data[2] = 3;
+    a.data[3] = 4;
 
-    b.data[0]=5; b.data[1]=6;
-    b.data[2]=7; b.data[3]=8;
+    b.data[0] = 5;
+    b.data[1] = 6;
+    b.data[2] = 7;
+    b.data[3] = 8;
 
     mat_mul(&a, &b, &c);
     mat_print(&c, "A*B (expect 19 22 / 43 50)");

@@ -1,6 +1,4 @@
-# build artifacts
-test_matrix
-test_activate
-test_network
+# build output
+build/
 *.o
 *.dSYM/
